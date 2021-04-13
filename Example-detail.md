@@ -1,0 +1,1 @@
+This page would contain detailed info, but it has no link structure.
